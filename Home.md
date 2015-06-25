@@ -1,4 +1,4 @@
-#Direct3D Game VS templates
+#Direct3D Game Visual Studio templates
 This repo contains simplified Visual C++ project templates. They are primarily intended for developer education, samples, and tutorials.
 
 See [this blog post](http://blogs.msdn.com/b/chuckw/archive/2015/01/06/direct3d-win32-game-visual-studio-template.aspx)
@@ -19,3 +19,6 @@ Install this using ``VSIX\Direct3DUWPGame.vsix``
 Contains the Direct3D UWP Game Visual Studio template for VS 2015 RC for the universal Windows platform for Windows 10 Preview.
 
 Install this using ``VSIX\Direct3DUWPGame.vsix``
+
+# VSIX
+VS Express editions do not support the extensibility features needed to install a ``VSIX`` package. Use VS Community or Pro+ editions instead.
