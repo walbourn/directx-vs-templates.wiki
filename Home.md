@@ -9,13 +9,13 @@ Contains the Visual Studio 2013 files for the Direct3D 11 Win32 Game Visual Stud
 
 Install this using ``VSIX\Direct3DWin32Game.vsix``
 
-## Win32Game_2015
+## Win32Game_2015 / Win32Game12_2015
 
 Contains the Visual Studio 2015 version of the Direct3D Win32 Game Visual Studio templates for Direct3D 11 and Direct3D 12.
 
 Install this using ``VSIX\Direct3DUWPGame.vsix``
 
-## UWPGame_2015
+## UWPGame_2015 / UWPGame12_2015
 
 Contains the Direct3D UWP Game Visual Studio template for VS 2015 for the universal Windows platform for Windows 10 for Direct3D 11 and Direct3D 12.
 
