@@ -3,13 +3,13 @@ This repo contains simplified Visual C++ project templates. They are primarily i
 
 See [this blog post](http://blogs.msdn.com/b/chuckw/archive/2015/01/06/direct3d-win32-game-visual-studio-template.aspx)
 
-## Win32Game_2013
+## d3d11game_win32_2013
 
 Contains the Visual Studio 2013 files for the Direct3D 11 Win32 Game Visual Studio template
 
 Install this using ``VSIX\Direct3DWin32Game.vsix``
 
-## Win32Game_2015 / Win32Game12_2015
+## d3d11game_win32  / d3d12game_win32  
 
 Contains the Visual Studio 2015 version of the Direct3D Win32 Game Visual Studio templates for Direct3D 11 and Direct3D 12.
 
@@ -17,7 +17,7 @@ Install this using ``VSIX\Direct3DUWPGame.vsix``
 
 > The Win32Game12_2015 template requires that the Windows Tools be installed as Direct3D 12 requires the Windows 10 SDK. See the [Visual Studio Team blog](http://blogs.msdn.com/b/vcblog/archive/2015/07/29/developing-for-windows-10-with-visual-c-2015.aspx) for details.
 
-## UWPGame_2015 / UWPGame12_2015
+## d3d11game_uwp  / d3d12game_uwp
 
 Contains the Direct3D UWP Game Visual Studio template for VS 2015 for the universal Windows platform for Windows 10 for Direct3D 11 and Direct3D 12.
 
