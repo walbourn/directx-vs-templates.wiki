@@ -1,6 +1,8 @@
 #Direct3D Game VS project templates
 This repo contains simplified Visual C++ project templates. They are primarily intended for developer education, samples, and tutorials.
 
+There are two versions of each template. The DR version adds a ``DeviceResources`` abstraction to isolate the device and swapchain code into it's own helper class.
+
 See [this blog post](http://blogs.msdn.com/b/chuckw/archive/2015/01/06/direct3d-win32-game-visual-studio-template.aspx)
 
 ## d3d11game_win32_2013
