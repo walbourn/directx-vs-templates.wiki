@@ -17,7 +17,7 @@ Contains the Visual Studio 2015 version of the Direct3D Win32 Game Visual Studio
 
 Install this using ``VSIX\Direct3DUWPGame.vsix``
 
-> The Win32Game12_2015 template requires that the Windows Tools be installed as Direct3D 12 requires the Windows 10 SDK. See the [Visual Studio Team blog](http://blogs.msdn.com/b/vcblog/archive/2015/07/29/developing-for-windows-10-with-visual-c-2015.aspx) for details.
+> The d3d12game_win32 template requires that the Windows Tools be installed as Direct3D 12 requires the Windows 10 SDK. See the [Visual Studio Team blog](http://blogs.msdn.com/b/vcblog/archive/2015/07/29/developing-for-windows-10-with-visual-c-2015.aspx) for details.
 
 ## d3d11game_uwp  / d3d12game_uwp
 
