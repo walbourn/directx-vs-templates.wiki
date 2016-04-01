@@ -37,4 +37,4 @@ VS Express editions do not support the extensibility features needed to install 
 # Known Issues
 With the [VS 2015 Update 2](https://blogs.msdn.microsoft.com/chuckw/2016/03/31/visual-studio-2015-update-2/) installed, when you create a UWP project you will be prompted with a dialog to select which version of the Windows 10 SDK, and set the 'minimum version' as well. The DirectX 12 Win32 VS templates use the same wizard, so will trigger the same dialog--although the 'minimum version' value is not used by Win32 projects.
 
-![New Universal Windows Project](https://github.com/walbourn/directx-vs-templates/wiki/newprojectui.PNG)
+![New Universal Windows Project](https://github.com/walbourn/directx-vs-templates/wiki/newuwp.PNG)
