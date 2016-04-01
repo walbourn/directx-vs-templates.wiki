@@ -1,5 +1,5 @@
 #Direct3D Game VS project templates
-This repo contains simplified Visual C++ project templates. They are primarily intended for developer education, samples, and tutorials.
+This repo contains Visual C++ project templates for game programming with DirectX. They are primarily intended for developer education, samples, and tutorials.
 
 There are two versions of each template. The standard version is described in [this tutorial lesson](https://github.com/Microsoft/DirectXTK/wiki/The-basic-game-loop). The DR version adds a [DeviceResources](https://github.com/Microsoft/DirectXTK/wiki/DeviceResources) abstraction to isolate the device and swapchain code into it's own helper class.
 
