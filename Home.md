@@ -7,6 +7,8 @@ See [this blog post](http://blogs.msdn.com/b/chuckw/archive/2015/01/06/direct3d-
 
 Install the latest with this link for [VS 2013](https://github.com/walbourn/directx-vs-templates/raw/master/VSIX/Direct3DWin32Game.vsix) or [VS 2015](https://github.com/walbourn/directx-vs-templates/raw/master/VSIX/Direct3DUWPGame.vsix). If you already have an older version installed, you can uninstall it from Visual Studio via Tools -> Extensions and Updates...
 
+![Extensions and Updates](https://github.com/Microsoft/directx-vs-templates/wiki/images/extensionsandupdatesui.PNG)
+
 ## d3d11game_win32_2013
 
 Contains the Visual Studio 2013 files for the Direct3D 11 Win32 Game Visual Studio template
