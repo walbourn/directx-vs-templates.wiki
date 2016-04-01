@@ -39,4 +39,4 @@ With the [VS 2015 Update 2](https://blogs.msdn.microsoft.com/chuckw/2016/03/31/v
 
 ![New Universal Windows Project](https://github.com/walbourn/directx-vs-templates/wiki/newuwpui.PNG)
 
-> The DirectX 12 Win32 VS templates use the same wizard, so will trigger the same dialog--although the 'minimum version' value is not used by Win32 projects.
+> The DirectX 12 Win32 VS templates use the same wizard, so will trigger the same dialog with the same title "New Universal Windows Project"--although the 'minimum version' value is not used by Win32 projects.
