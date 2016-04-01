@@ -3,6 +3,8 @@ This repo contains Visual C++ project templates for game programming with Direct
 
 There are two versions of each template. The standard version is described in [this tutorial lesson](https://github.com/Microsoft/DirectXTK/wiki/The-basic-game-loop). The DR version adds a [DeviceResources](https://github.com/Microsoft/DirectXTK/wiki/DeviceResources) abstraction to isolate the device and swapchain code into it's own helper class.
 
+![New Project](https://github.com/walbourn/directx-vs-templates/wiki/newprojectui.PNG)
+
 See [this blog post](http://blogs.msdn.com/b/chuckw/archive/2015/01/06/direct3d-win32-game-visual-studio-template.aspx) and [this one](http://blogs.msdn.com/b/chuckw/archive/2015/12/17/direct3d-game-visual-studio-templates-redux.aspx).
 
 Install the latest with this link for [VS 2013](https://github.com/walbourn/directx-vs-templates/raw/master/VSIX/Direct3DWin32Game.vsix) or [VS 2015](https://github.com/walbourn/directx-vs-templates/raw/master/VSIX/Direct3DUWPGame.vsix). If you already have an older version installed, you can uninstall it from Visual Studio via Tools -> Extensions and Updates...
