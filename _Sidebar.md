@@ -5,3 +5,5 @@
 # Related Projects
 
 [DirectX Tool Kit](https://github.com/Microsoft/DirectXTK)
+
+[DirectXMath](https://github.com/Microsoft/DirectXMath)
