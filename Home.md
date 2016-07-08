@@ -1,7 +1,7 @@
 #Direct3D Game VS project templates
 This repo contains Visual C++ project templates for game programming with DirectX. They are primarily intended for developer education, samples, and tutorials.
 
-There are two versions of each template. The standard version is described in [this tutorial lesson](https://github.com/Microsoft/DirectXTK/wiki/The-basic-game-loop). The DR version adds a [DeviceResources](https://github.com/Microsoft/DirectXTK/wiki/DeviceResources) abstraction to isolate the device and swapchain code into it's own helper class.
+There are two versions of each template. The standard version is described in [this tutorial lesson](https://github.com/Microsoft/DirectXTK/wiki/The-basic-game-loop). The DR version adds a ``DeviceResources` ([DX11](https://github.com/Microsoft/DirectXTK/wiki/DeviceResources) or [DX12](https://github.com/Microsoft/DirectXTK12/wiki/DeviceResources))abstraction to isolate the device and swapchain code into it's own helper class.
 
 ![New Project](https://github.com/walbourn/directx-vs-templates/wiki/newprojectui.PNG)
 
@@ -35,7 +35,7 @@ Install this using ``VSIX\Direct3DUWPGame.vsix``
 VS Express editions do not support the extensibility features needed to install a ``VSIX`` package. Use VS Community or Pro+ editions instead.
 
 # Windows 10 SDK Usage
-With the [VS 2015 Update 2](https://blogs.msdn.microsoft.com/chuckw/2016/03/31/visual-studio-2015-update-2/) installed, when you create a UWP project you will be prompted with a dialog to select which version of the Windows 10 SDK to use which will set the ``<WindowsTargetPlatformVersion>`` and ``<WindowsTargetPlatformMinVersion>`` values.
+With the [VS 2015 Update 2](https://blogs.msdn.microsoft.com/chuckw/2016/03/31/visual-studio-2015-update-2/) or [Update 3](https://blogs.msdn.microsoft.com/chuckw/2016/06/27/visual-studio-2015-update-3/) installed, when you create a UWP project you will be prompted with a dialog to select which version of the Windows 10 SDK to use which will set the ``<WindowsTargetPlatformVersion>`` and ``<WindowsTargetPlatformMinVersion>`` values.
 
 ![New Universal Windows Project](https://github.com/walbourn/directx-vs-templates/wiki/newuwpui.PNG)
 
