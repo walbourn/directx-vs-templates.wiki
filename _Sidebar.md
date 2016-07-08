@@ -10,8 +10,8 @@
 
 # Related Projects
 
-[DirectX Tool Kit for DX11](https://github.com/Microsoft/DirectXTK)
+[DirectX Tool Kit for DirectX 11](https://github.com/Microsoft/DirectXTK)
 
-[DirectX Tool Kit for DX12](https://github.com/Microsoft/DirectXTK12)
+[DirectX Tool Kit for DirectX 12](https://github.com/Microsoft/DirectXTK12)
 
 [DirectXMath](https://github.com/Microsoft/DirectXMath)
