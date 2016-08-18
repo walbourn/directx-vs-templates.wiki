@@ -31,6 +31,10 @@ Contains the Direct3D UWP Game Visual Studio template for VS 2015 for the univer
 
 Install this using ``VSIX\Direct3DUWPGame.vsix``
 
+## d3d11game_win32_dr_2013, d3d11game_win32_dr, d3d12game_win32_dr, d3d11game_uwp_dr, d3d12game_uwp_dr
+
+DeviceResources variants of the templates.
+
 # VSIX
 VS Express editions do not support the extensibility features needed to install a ``VSIX`` package. Use VS Community or Pro+ editions instead.
 
