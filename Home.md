@@ -17,7 +17,7 @@ Contains the Visual Studio 2013 files for the Direct3D 11 Win32 Game Visual Stud
 
 Install this using ``VSIX\Direct3DWin32Game.vsix``
 
-## d3d11game_win32  / d3d12game_win32  
+## d3d11game_win32, d3d12game_win32  
 
 Contains the Visual Studio 2015 version of the Direct3D Win32 Game Visual Studio templates for Direct3D 11 and Direct3D 12.
 
@@ -25,7 +25,7 @@ Install this using ``VSIX\Direct3DUWPGame.vsix``
 
 > The d3d12game_win32 template requires that the Windows Tools be installed as Direct3D 12 requires the Windows 10 SDK. See the [Visual Studio Team blog](http://blogs.msdn.com/b/vcblog/archive/2015/07/29/developing-for-windows-10-with-visual-c-2015.aspx) for details.
 
-## d3d11game_uwp  / d3d12game_uwp
+## d3d11game_uwp, d3d12game_uwp
 
 Contains the Direct3D UWP Game Visual Studio template for VS 2015 for the universal Windows platform for Windows 10 for Direct3D 11 and Direct3D 12.
 
