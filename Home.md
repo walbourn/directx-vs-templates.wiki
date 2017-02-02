@@ -35,6 +35,10 @@ Install this using ``VSIX\Direct3DUWPGame.vsix``
 
 DeviceResources variants of the templates.
 
+## d3d11game_uwp_cppwinrt, d3d12game_uwp_cppwinrt, d3d11game_uwp_cppwinrt_dr, d3d12game_uwp_cppwinrt_dr
+
+Contains a Direct3D UWP Game Visual Studio template for VS 2015 that makes use of the [C++/WinRT(https://github.com/Microsoft/cppwinrt) language projections rather than C++/CX (``/ZW``).
+
 # VSIX
 VS Express editions do not support the extensibility features needed to install a ``VSIX`` package. Use VS Community or Pro+ editions instead.
 
