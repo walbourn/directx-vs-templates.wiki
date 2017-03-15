@@ -7,7 +7,7 @@ There are two versions of each template. The standard version is described in th
 
 See [this blog post](http://blogs.msdn.com/b/chuckw/archive/2015/01/06/direct3d-win32-game-visual-studio-template.aspx) and [this one](http://blogs.msdn.com/b/chuckw/archive/2015/12/17/direct3d-game-visual-studio-templates-redux.aspx).
 
-Install the latest with this link for [VS 2013](https://github.com/walbourn/directx-vs-templates/raw/master/VSIX/Direct3DWin32Game.vsix) or [VS 2015](https://github.com/walbourn/directx-vs-templates/raw/master/VSIX/Direct3DUWPGame.vsix). If you already have an older version installed, you can uninstall it from Visual Studio via Tools -> Extensions and Updates...
+Install the latest with this link for [VS 2013](https://github.com/walbourn/directx-vs-templates/raw/master/VSIX/Direct3DWin32Game.vsix) or [VS 2015 / VS 2017](https://github.com/walbourn/directx-vs-templates/raw/master/VSIX/Direct3DUWPGame.vsix). If you already have an older version installed, you can uninstall it from Visual Studio via Tools -> Extensions and Updates...
 
 ![Extensions and Updates](https://github.com/walbourn/directx-vs-templates/wiki/extensionsandupdatesui.PNG)
 
@@ -19,7 +19,7 @@ Install this using ``VSIX\Direct3DWin32Game.vsix``
 
 ## d3d11game_win32, d3d12game_win32  
 
-Contains the Visual Studio 2015 version of the Direct3D Win32 Game Visual Studio templates for Direct3D 11 and Direct3D 12.
+Contains the Visual Studio 2015 and 2017 version of the Direct3D Win32 Game Visual Studio templates for Direct3D 11 and Direct3D 12.
 
 Install this using ``VSIX\Direct3DUWPGame.vsix``
 
@@ -27,7 +27,7 @@ Install this using ``VSIX\Direct3DUWPGame.vsix``
 
 ## d3d11game_uwp, d3d12game_uwp
 
-Contains the Direct3D UWP Game Visual Studio template for VS 2015 for the universal Windows platform for Windows 10 for Direct3D 11 and Direct3D 12.
+Contains the Direct3D UWP Game Visual Studio template for VS 2015 and 2017 for the universal Windows platform for Windows 10 for Direct3D 11 and Direct3D 12.
 
 Install this using ``VSIX\Direct3DUWPGame.vsix``
 
@@ -37,7 +37,7 @@ DeviceResources variants of the templates.
 
 ## d3d11game_uwp_cppwinrt, d3d12game_uwp_cppwinrt, d3d11game_uwp_cppwinrt_dr, d3d12game_uwp_cppwinrt_dr
 
-Contains a Direct3D UWP Game Visual Studio template for VS 2015 that makes use of the [C++/WinRT](https://github.com/Microsoft/cppwinrt) language projections rather than C++/CX (``/ZW``).
+Contains a Direct3D UWP Game Visual Studio template for VS 2015 and 2017 that makes use of the [C++/WinRT](https://github.com/Microsoft/cppwinrt) language projections rather than C++/CX (``/ZW``).
 
 > These templates make use of ``Microsoft::WRL::ComPtr`` rather than ``winrt::com_ptr`` so the code is more consistent between the various version. When using C++/WinRT and WRL together, you may have to use explicit ``winrt::`` name resolution for the ``Windows`` and ``Windows::Foundation`` namespaces as WRL declares a few templates in those namespaces that you can't avoid when using WRL.
 
@@ -45,10 +45,10 @@ Contains a Direct3D UWP Game Visual Studio template for VS 2015 that makes use o
 VS Express editions do not support the extensibility features needed to install a ``VSIX`` package. Use VS Community or Pro+ editions instead.
 
 # Windows 10 SDK Usage
-With the [VS 2015 Update 2](https://blogs.msdn.microsoft.com/chuckw/2016/03/31/visual-studio-2015-update-2/) or [Update 3](https://blogs.msdn.microsoft.com/chuckw/2016/06/27/visual-studio-2015-update-3/) installed, when you create a UWP project you will be prompted with a dialog to select which version of the Windows 10 SDK to use which will set the ``<WindowsTargetPlatformVersion>`` and ``<WindowsTargetPlatformMinVersion>`` values.
+With [VS 2015 Update 2](https://blogs.msdn.microsoft.com/chuckw/2016/03/31/visual-studio-2015-update-2/), [Update 3](https://blogs.msdn.microsoft.com/chuckw/2016/06/27/visual-studio-2015-update-3/), or [VS 2017](https://blogs.msdn.microsoft.com/chuckw/2017/03/07/visual-studio-2017/), when you create a project you will be prompted with a dialog to select which version of the Windows 10 SDK to use which will set the ``<WindowsTargetPlatformVersion>`` and ``<WindowsTargetPlatformMinVersion>`` values.
 
 ![New Universal Windows Project](https://github.com/walbourn/directx-vs-templates/wiki/newuwpui.PNG)
 
-> The DirectX 12 Win32 VS templates use the same wizard, so will trigger the same dialog with the same title "New Universal Windows Project". DirectX 12 APIs are only in the Windows 10 SDK and the dialog lets you select the *Target Version* to build against. Note that the *Minimum Version* value is not used by Win32 projects.
+> The Win32 VS templates use the same wizard as this is required for DirectX 12, so will trigger the same dialog with the same title "New Universal Windows Project". DirectX 12 APIs are only in the Windows 10 SDK and the dialog lets you select the *Target Version* to build against. Note that the *Minimum Version* value is not used by Win32 projects.
 
 **Note:** The latest version of ``d3dx12.h`` requires the [Windows 10 SDK Anniversary Update SDK (14393)](https://blogs.msdn.microsoft.com/chuckw/2016/08/02/windows-10-anniversary-update-sdk/)
