@@ -49,6 +49,6 @@ With [VS 2015 Update 2](https://blogs.msdn.microsoft.com/chuckw/2016/03/31/visua
 
 ![New Universal Windows Project](https://github.com/walbourn/directx-vs-templates/wiki/newuwpui.PNG)
 
-> The Win32 VS templates use the same wizard as this is required for DirectX 12, so will trigger the same dialog with the same title "New Universal Windows Project". DirectX 12 APIs are only in the Windows 10 SDK and the dialog lets you select the *Target Version* to build against. Note that the *Minimum Version* value is not used by Win32 projects.
+> The Win32 VS templates use the same wizard, so will trigger the same dialog with the same title "New Universal Windows Project". DirectX 12 APIs are only in the Windows 10 SDK and the dialog lets you select the *Target Version* to build against. With VS 2017, the Windows 8.1 SDK is not installed by default, so these templates encourage using the Windows 10 SDK for all project types. Note that the *Minimum Version* value is not used by Win32 projects.
 
 **Note:** The latest version of ``d3dx12.h`` requires the [Windows 10 SDK Anniversary Update SDK (14393)](https://blogs.msdn.microsoft.com/chuckw/2016/08/02/windows-10-anniversary-update-sdk/)
