@@ -58,4 +58,4 @@ With [VS 2015 Update 2](https://blogs.msdn.microsoft.com/chuckw/2016/03/31/visua
 
 * When using C++/WinRT with the Windows 10 Anniversary Update SDK (14393), use NuGet package [2017.2.28](https://www.nuget.org/packages/cppwinrt/2017.2.28.4)
 
-* When using C++/WinRT with the Windows 10 Creators Update SDK (15063), use NuGet package [2017.4.6](https://www.nuget.org/packages/cppwinrt/2017.4.6.1)
+* When using C++/WinRT with the Windows 10 Creators Update SDK (15063), use NuGet package [2017.8.25](https://www.nuget.org/packages/cppwinrt/2017.8.25.1)
