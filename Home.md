@@ -9,15 +9,9 @@ See [this blog post](http://blogs.msdn.com/b/chuckw/archive/2015/01/06/direct3d-
 
 Install the latest with this link for [VS 2015 / VS 2017](https://github.com/walbourn/directx-vs-templates/raw/master/VSIX/Direct3DUWPGame.vsix). If you already have an older version installed, you can uninstall it from Visual Studio via Tools -> Extensions and Updates...
 
-> The last VS 2013 version of the VSIX was [July 2017](https://github.com/walbourn/directx-vs-templates/raw/jul2017/VSIX/Direct3DWin32Game.vsix)
+> The last VS 2013 version of the ``VSIX`` was [July 2017](https://github.com/walbourn/directx-vs-templates/raw/jul2017/VSIX/Direct3DWin32Game.vsix)
 
 ![Extensions and Updates](https://github.com/walbourn/directx-vs-templates/wiki/extensionsandupdatesui.PNG)
-
-## d3d11game_win32_2013
-
-Contains the Visual Studio 2013 files for the Direct3D 11 Win32 Game Visual Studio template
-
-Install this using ``VSIX\Direct3DWin32Game.vsix``
 
 ## d3d11game_win32, d3d12game_win32  
 
@@ -33,7 +27,7 @@ Contains the Direct3D UWP Game Visual Studio template for VS 2015 and 2017 for t
 
 Install this using ``VSIX\Direct3DUWPGame.vsix``
 
-## d3d11game_win32_dr_2013, d3d11game_win32_dr, d3d12game_win32_dr, d3d11game_uwp_dr, d3d12game_uwp_dr
+## d3d11game_win32_dr, d3d12game_win32_dr, d3d11game_uwp_dr, d3d12game_uwp_dr
 
 DeviceResources variants of the templates.
 
