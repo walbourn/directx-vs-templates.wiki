@@ -58,4 +58,7 @@ With [VS 2015 Update 2](https://blogs.msdn.microsoft.com/chuckw/2016/03/31/visua
 
 * When using C++/WinRT with the Windows 10 Fall Creators Update SDK (16299), use NuGet package [2017.10.13](https://www.nuget.org/packages/cppwinrt/2017.10.13.1)
 
+* When using C++/WinRT with the Windows 10 April 2018 Update SDK (17134), use of the NuGet package is not required. See [this blog post](https://blogs.msdn.microsoft.com/vcblog/2017/11/01/cppwinrt-is-now-included-the-windows-sdk/).
+
+
 * VS 2017 users should apply the [15.4 update](https://blogs.msdn.microsoft.com/chuckw/2017/10/11/windows-10-fall-creators-update-sdk/), [15.5 update](https://blogs.msdn.microsoft.com/chuckw/2017/12/05/vs-2017-15-5-update/), or [15.6 update](https://blogs.msdn.microsoft.com/chuckw/2018/03/06/vs-2017-15-6-update/)
