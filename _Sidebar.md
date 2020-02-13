@@ -4,6 +4,7 @@
 * Windows 7 Service Pack 1
 
 # For Development
+* Visual Studio 2019
 * Visual Studio 2017
 * Visual Studio 2015
 
