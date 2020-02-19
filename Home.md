@@ -19,7 +19,7 @@ See [this blog post](http://blogs.msdn.com/b/chuckw/archive/2015/01/06/direct3d-
 
 ## d3d11game_win32, d3d12game_win32  
 
-Contains the Visual Studio 2015 and 2017 version of the Direct3D Win32 Game Visual Studio templates for Direct3D 11 and Direct3D 12.
+Contains the Visual Studio 2015, 2017, and 2019 version of the Direct3D Win32 Game Visual Studio templates for Direct3D 11 and Direct3D 12.
 
 Install this using ``VSIX\Direct3DUWPGame.vsix``
 
@@ -27,7 +27,7 @@ Install this using ``VSIX\Direct3DUWPGame.vsix``
 
 ## d3d11game_uwp, d3d12game_uwp
 
-Contains the Direct3D UWP Game Visual Studio template for VS 2015 and 2017 for the universal Windows platform for Windows 10 for Direct3D 11 and Direct3D 12.
+Contains the Direct3D UWP Game Visual Studio template for VS 2015, 2017, and 2019 for the universal Windows platform for Windows 10 for Direct3D 11 and Direct3D 12.
 
 Install this using ``VSIX\Direct3DUWPGame.vsix``
 
@@ -37,7 +37,7 @@ DeviceResources variants of the templates.
 
 ## d3d11game_uwp_cppwinrt, d3d12game_uwp_cppwinrt, d3d11game_uwp_cppwinrt_dr, d3d12game_uwp_cppwinrt_dr
 
-Contains a Direct3D UWP Game Visual Studio template for VS 2015 and 2017 that makes use of the [C++/WinRT](https://github.com/Microsoft/cppwinrt) language projections rather than C++/CX (``/ZW``).
+Contains a Direct3D UWP Game Visual Studio template for VS 2015, 2017, and 2019 that makes use of the [C++/WinRT](https://github.com/Microsoft/cppwinrt) language projections rather than C++/CX (``/ZW``).
 
 > These templates make use of ``Microsoft::WRL::ComPtr`` rather than ``winrt::com_ptr`` so the code is more consistent between the various version. When using C++/WinRT and WRL together, you may have to use explicit ``winrt::`` name resolution for the ``Windows`` and ``Windows::Foundation`` namespaces as WRL declares a few templates in those namespaces that you can't avoid when using WRL.
 
