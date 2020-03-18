@@ -14,11 +14,13 @@ There are two versions of each template. The standard version is described in th
 ## Visual Studio 2017
 * From the drop-down menu, select **File** and then **New** -> **Project...**
 * Select "Visual C++" on the left-hand tree-view.
+
 ![New Project](https://github.com/walbourn/directx-vs-templates/wiki/newprojectui.PNG)
 
 ## Visual Studio 2019
 * From the drop-down menu, select **File** and then **New** -> **Project...** or on the startup dialog select **Create a new project**
 * Select "Games" on the project types filter. You can optionally type "Win32" or "UWP" in the search box as well.
+
 ![New Project](https://github.com/walbourn/directx-vs-templates/wiki/newprojectuinew.PNG)
 
 > See [this blog post](https://walbourn.github.io/direct3d-win32-game-visual-studio-template/) and [this one](https://walbourn.github.io/direct3d-game-visual-studio-templates-redux/).
