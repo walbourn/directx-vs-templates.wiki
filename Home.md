@@ -11,9 +11,15 @@ This repo contains Visual C++ project templates for game programming with Direct
 
 There are two versions of each template. The standard version is described in the _Basic game loop_ tutorial lesson ([DX11](https://github.com/Microsoft/DirectXTK/wiki/The-basic-game-loop) or [DX12](https://github.com/Microsoft/DirectXTK12/wiki/The-basic-game-loop)). The DR version adds a ``DeviceResources`` ([DX11](https://github.com/Microsoft/DirectXTK/wiki/DeviceResources) or [DX12](https://github.com/Microsoft/DirectXTK12/wiki/DeviceResources)) abstraction to isolate the device and swapchain code into it's own helper class.
 
+## Visual Studio 2017
+
 ![New Project](https://github.com/walbourn/directx-vs-templates/wiki/newprojectui.PNG)
 
-See [this blog post](https://walbourn.github.io/direct3d-win32-game-visual-studio-template/) and [this one](https://walbourn.github.io/direct3d-game-visual-studio-templates-redux/).
+## Visual Studio 2019
+
+![New Project](https://github.com/walbourn/directx-vs-templates/wiki/newprojectuinew.PNG)
+
+> See [this blog post](https://walbourn.github.io/direct3d-win32-game-visual-studio-template/) and [this one](https://walbourn.github.io/direct3d-game-visual-studio-templates-redux/).
 
 ![Extensions and Updates](https://github.com/walbourn/directx-vs-templates/wiki/extensionsandupdatesui.PNG)
 
