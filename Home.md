@@ -2,7 +2,7 @@
 
 ![GitHub last commit](https://img.shields.io/github/last-commit/walbourn/directx-vs-templates?style=for-the-badge)
 
-Install the latest with this link for [VS VS 2017 / VS 2019](https://github.com/walbourn/directx-vs-templates/raw/master/VSIX/Direct3DUWPGame.vsix). If you already have an older version installed, you can uninstall it from Visual Studio via Tools -> Extensions and Updates...
+Install the latest with this link for [VS 2017 / VS 2019](https://github.com/walbourn/directx-vs-templates/raw/master/VSIX/Direct3DUWPGame.vsix). If you already have an older version installed, you can uninstall it from Visual Studio via Tools -> Extensions and Updates...
 
 > The last VS 2013 version of the ``VSIX`` was [July 2017](https://github.com/walbourn/directx-vs-templates/raw/jul2017/VSIX/Direct3DWin32Game.vsix). The last VS 2015 version was [October 2019](https://github.com/walbourn/directx-vs-templates/raw/oct2019/VSIX/Direct3DUWPGame.vsix).
 
