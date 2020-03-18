@@ -23,7 +23,7 @@ There are two versions of each template. The standard version is described in th
 * From the drop-down menu, select **File** and then **New** -> **Project...** or on the startup dialog select **Create a new project**
 * Select "Games" on the project types filter. You can optionally type "Win32" or "UWP" in the search box as well.
 
-![New Project](https://github.com/walbourn/directx-vs-templates/wiki/newprojectuinew.PNG)
+![New Project](https://github.com/walbourn/directx-vs-templates/wiki/newprojectui2019.PNG)
 
 ![Extensions and Updates](https://github.com/walbourn/directx-vs-templates/wiki/extensionsandupdatesui.PNG)
 
