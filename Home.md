@@ -25,6 +25,7 @@ There are two versions of each template. The standard version is described in th
 
 ![New Project](https://github.com/walbourn/directx-vs-templates/wiki/newprojectui2019.PNG)
 
+## Uninstalling
 ![Extensions and Updates](https://github.com/walbourn/directx-vs-templates/wiki/extensionsandupdatesui.PNG)
 
 ## d3d11game_win32, d3d12game_win32  
