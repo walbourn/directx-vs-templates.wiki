@@ -2,9 +2,9 @@
 
 ![GitHub last commit](https://img.shields.io/github/last-commit/walbourn/directx-vs-templates?style=for-the-badge)
 
-Install the latest with this link for [VS 2015 / VS 2017 / VS 2019](https://github.com/walbourn/directx-vs-templates/raw/master/VSIX/Direct3DUWPGame.vsix). If you already have an older version installed, you can uninstall it from Visual Studio via Tools -> Extensions and Updates...
+Install the latest with this link for [VS VS 2017 / VS 2019](https://github.com/walbourn/directx-vs-templates/raw/master/VSIX/Direct3DUWPGame.vsix). If you already have an older version installed, you can uninstall it from Visual Studio via Tools -> Extensions and Updates...
 
-> The last VS 2013 version of the ``VSIX`` was [July 2017](https://github.com/walbourn/directx-vs-templates/raw/jul2017/VSIX/Direct3DWin32Game.vsix)
+> The last VS 2013 version of the ``VSIX`` was [July 2017](https://github.com/walbourn/directx-vs-templates/raw/jul2017/VSIX/Direct3DWin32Game.vsix). The last VS 2015 version was [October 2019](https://github.com/walbourn/directx-vs-templates/raw/oct2019/VSIX/Direct3DUWPGame.vsix).
 
 # Direct3D Game VS project templates
 This repo contains Visual C++ project templates for game programming with DirectX. They are primarily intended for developer education, samples, and tutorials.
@@ -19,7 +19,7 @@ See [this blog post](http://blogs.msdn.com/b/chuckw/archive/2015/01/06/direct3d-
 
 ## d3d11game_win32, d3d12game_win32  
 
-Contains the Visual Studio 2015, 2017, and 2019 version of the Direct3D Win32 Game Visual Studio templates for Direct3D 11 and Direct3D 12.
+Contains the Visual Studio 2017 and 2019 version of the Direct3D Win32 Game Visual Studio templates for Direct3D 11 and Direct3D 12.
 
 Install this using ``VSIX\Direct3DUWPGame.vsix``
 
@@ -27,7 +27,7 @@ Install this using ``VSIX\Direct3DUWPGame.vsix``
 
 ## d3d11game_uwp, d3d12game_uwp
 
-Contains the Direct3D UWP Game Visual Studio template for VS 2015, 2017, and 2019 for the universal Windows platform for Windows 10 for Direct3D 11 and Direct3D 12.
+Contains the Direct3D UWP Game Visual Studio template for VS 2017 and 2019 for the universal Windows platform for Windows 10 for Direct3D 11 and Direct3D 12.
 
 Install this using ``VSIX\Direct3DUWPGame.vsix``
 
@@ -37,7 +37,7 @@ DeviceResources variants of the templates.
 
 ## d3d11game_uwp_cppwinrt, d3d12game_uwp_cppwinrt, d3d11game_uwp_cppwinrt_dr, d3d12game_uwp_cppwinrt_dr
 
-Contains a Direct3D UWP Game Visual Studio template for VS 2015, 2017, and 2019 that makes use of the [C++/WinRT](https://github.com/Microsoft/cppwinrt) language projections rather than C++/CX (``/ZW``).
+Contains a Direct3D UWP Game Visual Studio template for VS 2017 and 2019 that makes use of the [C++/WinRT](https://github.com/Microsoft/cppwinrt) language projections rather than C++/CX (``/ZW``).
 
 > These templates make use of ``Microsoft::WRL::ComPtr`` rather than ``winrt::com_ptr`` so the code is more consistent between the various version. When using C++/WinRT and WRL together, you may have to use explicit ``winrt::`` name resolution for the ``Windows`` and ``Windows::Foundation`` namespaces as WRL declares a few templates in those namespaces that you can't avoid when using WRL.
 
@@ -47,7 +47,7 @@ VS Express editions do not support the extensibility features needed to install 
 > The source for the ``Direct3DUWPGame.vsix`` is on GitHub. This requires VS 2017 with the *.NET desktop development* workload (``Microsoft.VisualStudio.Workload.ManagedDesktop``) and the *Visual Studio extension development* workload (``Microsoft.VisualStudio.Workload.VisualStudioExtension``).
 
 # Windows 10 SDK Usage
-With [VS 2015 Update 2](https://blogs.msdn.microsoft.com/chuckw/2016/03/31/visual-studio-2015-update-2/), [Update 3](https://blogs.msdn.microsoft.com/chuckw/2016/06/27/visual-studio-2015-update-3/), or [VS 2017](https://blogs.msdn.microsoft.com/chuckw/2017/03/07/visual-studio-2017/), when you create a project you will be prompted with a dialog to select which version of the Windows 10 SDK to use which will set the ``<WindowsTargetPlatformVersion>`` and ``<WindowsTargetPlatformMinVersion>`` values.
+With [VS 2017](https://blogs.msdn.microsoft.com/chuckw/2017/03/07/visual-studio-2017/), when you create a project you will be prompted with a dialog to select which version of the Windows 10 SDK to use which will set the ``<WindowsTargetPlatformVersion>`` and ``<WindowsTargetPlatformMinVersion>`` values.
 
 ![New Universal Windows Project](https://github.com/walbourn/directx-vs-templates/wiki/newuwpui.PNG)
 
