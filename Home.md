@@ -76,3 +76,30 @@ With [VS 2017](https://blogs.msdn.microsoft.com/chuckw/2017/03/07/visual-studio-
 * When using C++/WinRT with the Windows 10 April 2018 Update SDK (17134), use of the NuGet package is not required. See [this blog post](https://blogs.msdn.microsoft.com/vcblog/2017/11/01/cppwinrt-is-now-included-the-windows-sdk/).
 
 * VS 2017 users should apply the [15.5 update](https://blogs.msdn.microsoft.com/chuckw/2017/12/05/vs-2017-15-5-update/) or later.
+
+# CMake projects
+
+There are CMake files available for the Win32 templates here:
+
+<table>
+ <tr>
+     <td>d3d11game_win32</td>
+     <td><a href="https://github.com/walbourn/directx-vs-templates/blob/master/d3d11game_win32/CMakeLists.txt">CMakeLists.txt</a></td>
+     <td><a href="https://github.com/walbourn/directx-vs-templates/blob/master/d3d11game_win32/CMakeSettings.json">CMakeSettings.json</a></td>
+ </tr>
+ <tr>
+     <td>d3d11game_win32_dr</td>
+     <td><a href="https://github.com/walbourn/directx-vs-templates/blob/master/d3d11game_win32_dr/CMakeLists.txt">CMakeLists.txt</a></td>
+     <td><a href="https://github.com/walbourn/directx-vs-templates/blob/master/d3d11game_win32_dr/CMakeSettings.json">CMakeSettings.json</a></td>
+ </tr>
+ <tr>
+     <td>d3d12game_win32</td>
+     <td><a href="https://github.com/walbourn/directx-vs-templates/blob/master/d3d12game_win32/CMakeLists.txt">CMakeLists.txt</a></td>
+     <td><a href="https://github.com/walbourn/directx-vs-templates/blob/master/d3d12game_win32/CMakeSettings.json">CMakeSettings.json</a></td>
+ </tr>
+ <tr>
+     <td>d3d12game_win32_dr</td>
+     <td><a href="https://github.com/walbourn/directx-vs-templates/blob/master/d3d12game_win32_dr/CMakeLists.txt">CMakeLists.txt</a></td>
+     <td><a href="https://github.com/walbourn/directx-vs-templates/blob/master/d3d12game_win32_dr/CMakeSettings.json">CMakeSettings.json</a></td>
+ </tr>
+</table>
