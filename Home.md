@@ -40,7 +40,7 @@ Contains the Visual Studio 2017 and 2019 version of the Direct3D Win32 Game Visu
 
 Install this using ``VSIX\Direct3DUWPGame.vsix``
 
-> The d3d12game_win32 template requires that the Windows Tools be installed as Direct3D 12 requires the Windows 10 SDK. See the [Visual Studio Team blog](http://blogs.msdn.com/b/vcblog/archive/2015/07/29/developing-for-windows-10-with-visual-c-2015.aspx) for details.
+> The d3d12game_win32 template requires that the Windows Tools be installed as Direct3D 12 requires the Windows 10 SDK. See the [Visual Studio Team blog](https://devblogs.microsoft.com/cppblog/developing-for-windows-10-with-visual-c-2015/) for details.
 
 ## d3d11game_uwp, d3d12game_uwp
 
@@ -71,7 +71,7 @@ With [VS 2017](https://blogs.msdn.microsoft.com/chuckw/2017/03/07/visual-studio-
 > The Win32 VS templates use the same wizard, so will trigger the same dialog with the same title "New Universal Windows Project". DirectX 12 APIs are only in the Windows 10 SDK and the dialog lets you select the *Target Version* to build against. With VS 2017, the Windows 8.1 SDK is not installed by default, so these templates encourage using the Windows 10 SDK for all project types. Note that the *Minimum Version* value is not used by Win32 projects.
 
 # Release notes
-* The latest version of ``d3dx12.h`` requires the *Windows 10 SDK Anniversary Update SDK* [14393](https://blogs.msdn.microsoft.com/chuckw/2016/08/02/windows-10-anniversary-update-sdk/) or later.
+* The latest version of ``d3dx12.h`` requires the *Windows 10 SDK Anniversary Update SDK* [14393](https://walbourn.github.io/windows-10-anniversary-update-sdk/) or later.
 
 * When using C++/WinRT with the Windows 10 Anniversary Update SDK (14393), use NuGet package [2017.2.28](https://www.nuget.org/packages/cppwinrt/2017.2.28.4)
 
@@ -79,11 +79,11 @@ With [VS 2017](https://blogs.msdn.microsoft.com/chuckw/2017/03/07/visual-studio-
 
 * When using C++/WinRT with the Windows 10 Fall Creators Update SDK (16299), use NuGet package [2017.10.13](https://www.nuget.org/packages/cppwinrt/2017.10.13.1)
 
-* When using C++/WinRT with the Windows 10 April 2018 Update SDK (17134) or later, use of the NuGet package is not required. See [this blog post](https://blogs.msdn.microsoft.com/vcblog/2017/11/01/cppwinrt-is-now-included-the-windows-sdk/).
+* When using C++/WinRT with the Windows 10 April 2018 Update SDK (17134) or later, use of the NuGet package is not required. See [this blog post](https://devblogs.microsoft.com/cppblog/cppwinrt-is-now-included-the-windows-sdk/).
 
-* VS 2019 users wanting to make use of C++/WinRT should upgrade to the Windows 10 SDK ([19041](https://walbourn.github.io/windows-10-may-2020-update-sdk/)) or the [Microsoft.Windows.CppWinRT](https://www.nuget.org/packages/Microsoft.Windows.CppWinRT/) NuGet package.
+* VS 2019 users wanting to make use of C++/WinRT should upgrade to the Windows 10 SDK ([19041](https://walbourn.github.io/windows-10-may-2020-update-sdk/)) or utilize the [Microsoft.Windows.CppWinRT](https://www.nuget.org/packages/Microsoft.Windows.CppWinRT/) NuGet package.
 
-* VS 2017 users should apply the [15.5 update](https://blogs.msdn.microsoft.com/chuckw/2017/12/05/vs-2017-15-5-update/) or later.
+* VS 2017 users should apply the [15.5 update](https://walbourn.github.io/vs-2017-15-5-update/) or later.
 
 # CMake projects
 
