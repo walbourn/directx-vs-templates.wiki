@@ -28,6 +28,12 @@ There are two versions of each template. The standard version is described in th
 ## Uninstalling
 ![Extensions and Updates](https://github.com/walbourn/directx-vs-templates/wiki/extensionsandupdatesui.PNG)
 
+You can also remove all instances from a Visual Studio Developer Command Prompt:
+
+```
+VSIXInstaller.exe /q /u:Direct3DUWPGame-1
+```
+
 ## d3d11game_win32, d3d12game_win32  
 
 Contains the Visual Studio 2017 and 2019 version of the Direct3D Win32 Game Visual Studio templates for Direct3D 11 and Direct3D 12.
