@@ -79,7 +79,9 @@ With [VS 2017](https://blogs.msdn.microsoft.com/chuckw/2017/03/07/visual-studio-
 
 * When using C++/WinRT with the Windows 10 Fall Creators Update SDK (16299), use NuGet package [2017.10.13](https://www.nuget.org/packages/cppwinrt/2017.10.13.1)
 
-* When using C++/WinRT with the Windows 10 April 2018 Update SDK (17134), use of the NuGet package is not required. See [this blog post](https://blogs.msdn.microsoft.com/vcblog/2017/11/01/cppwinrt-is-now-included-the-windows-sdk/).
+* When using C++/WinRT with the Windows 10 April 2018 Update SDK (17134) or later, use of the NuGet package is not required. See [this blog post](https://blogs.msdn.microsoft.com/vcblog/2017/11/01/cppwinrt-is-now-included-the-windows-sdk/).
+
+* VS 2019 users wanting to make use of C++/WinRT should upgrade to the Windows 10 SDK ([19041](https://walbourn.github.io/windows-10-may-2020-update-sdk/)) or the [Microsoft.Windows.CppWinRT](https://www.nuget.org/packages/Microsoft.Windows.CppWinRT/) NuGet package.
 
 * VS 2017 users should apply the [15.5 update](https://blogs.msdn.microsoft.com/chuckw/2017/12/05/vs-2017-15-5-update/) or later.
 
