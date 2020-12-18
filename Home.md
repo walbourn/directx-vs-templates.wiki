@@ -112,4 +112,4 @@ There are CMake files available for the Win32 templates here:
  </tr>
 </table>
 
-To create a new template without the use of Visual Studio for cmake, you can use the [``createcmake.ps1``](https://github.com/walbourn/directx-vs-templates/blob/master/VSIX/createcmake.ps1) PowerShell script.
+To create a new template instance without the use of Visual Studio, you can use the [``createcmake.ps1``](https://github.com/walbourn/directx-vs-templates/blob/master/VSIX/createcmake.ps1) PowerShell script.
