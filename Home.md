@@ -73,10 +73,6 @@ With [VS 2017](https://blogs.msdn.microsoft.com/chuckw/2017/03/07/visual-studio-
 # Release notes
 * The latest version of ``d3dx12.h`` requires the *Windows 10 SDK Anniversary Update SDK* [14393](https://walbourn.github.io/windows-10-anniversary-update-sdk/) or later.
 
-* When using C++/WinRT with the Windows 10 Anniversary Update SDK (14393), use NuGet package [2017.2.28](https://www.nuget.org/packages/cppwinrt/2017.2.28.4)
-
-* When using C++/WinRT with the Windows 10 Creators Update SDK (15063), use NuGet package [2017.8.25](https://www.nuget.org/packages/cppwinrt/2017.8.25.1)
-
 * When using C++/WinRT with the Windows 10 Fall Creators Update SDK (16299), use NuGet package [2017.10.13](https://www.nuget.org/packages/cppwinrt/2017.10.13.1)
 
 * When using C++/WinRT with the Windows 10 April 2018 Update SDK (17134) or later, use of the NuGet package is not required. See [this blog post](https://devblogs.microsoft.com/cppblog/cppwinrt-is-now-included-the-windows-sdk/).
