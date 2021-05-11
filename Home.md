@@ -109,3 +109,5 @@ There are CMake files available for the Win32 templates here:
 </table>
 
 To create a new template instance without the use of Visual Studio, you can use the [``createcmake.ps1``](https://github.com/walbourn/directx-vs-templates/blob/master/VSIX/createcmake.ps1) PowerShell script.
+
+> To use the latest versions of DirectXMath and the Direct3D 12 headers, install them via [vcpkg](https://vcpkg.io/) and then add ``cmakeToolchain`` set to ``D:\\vcpkg\\scripts\\buildsystems\\vcpkg.cmake``. The ``CMakeLists.txt`` will automatically use the vcpkg libraries.
