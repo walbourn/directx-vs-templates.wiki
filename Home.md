@@ -2,7 +2,7 @@
 
 ![GitHub last commit](https://img.shields.io/github/last-commit/walbourn/directx-vs-templates?style=for-the-badge)
 
-Install the latest with this link for [VS 2017 / VS 2019](https://github.com/walbourn/directx-vs-templates/raw/master/VSIX/Direct3DUWPGame.vsix). If you already have an older version installed, you can uninstall it from Visual Studio via Tools -> Extensions and Updates...
+Install the latest with this link for [VS 2017 / VS 2019](https://github.com/walbourn/directx-vs-templates/raw/main/VSIX/Direct3DUWPGame.vsix). If you already have an older version installed, you can uninstall it from Visual Studio via Tools -> Extensions and Updates...
 
 > The last VS 2013 version of the ``VSIX`` was [July 2017](https://github.com/walbourn/directx-vs-templates/raw/jul2017/VSIX/Direct3DWin32Game.vsix). The last VS 2015 version was [October 2019](https://github.com/walbourn/directx-vs-templates/raw/oct2019/VSIX/Direct3DUWPGame.vsix).
 
@@ -88,26 +88,26 @@ There are CMake files available for the Win32 templates here:
 <table>
  <tr>
      <td>d3d11game_win32</td>
-     <td><a href="https://github.com/walbourn/directx-vs-templates/raw/master/d3d11game_win32/CMakeLists.txt">CMakeLists.txt</a></td>
-     <td><a href="https://github.com/walbourn/directx-vs-templates/raw/master/d3d11game_win32/CMakeSettings.json">CMakeSettings.json</a></td>
+     <td><a href="https://github.com/walbourn/directx-vs-templates/raw/main/d3d11game_win32/CMakeLists.txt">CMakeLists.txt</a></td>
+     <td><a href="https://github.com/walbourn/directx-vs-templates/raw/main/d3d11game_win32/CMakeSettings.json">CMakeSettings.json</a></td>
  </tr>
  <tr>
      <td>d3d11game_win32_dr</td>
-     <td><a href="https://github.com/walbourn/directx-vs-templates/raw/master/d3d11game_win32_dr/CMakeLists.txt">CMakeLists.txt</a></td>
-     <td><a href="https://github.com/walbourn/directx-vs-templates/raw/master/d3d11game_win32_dr/CMakeSettings.json">CMakeSettings.json</a></td>
+     <td><a href="https://github.com/walbourn/directx-vs-templates/raw/main/d3d11game_win32_dr/CMakeLists.txt">CMakeLists.txt</a></td>
+     <td><a href="https://github.com/walbourn/directx-vs-templates/raw/main/d3d11game_win32_dr/CMakeSettings.json">CMakeSettings.json</a></td>
  </tr>
  <tr>
      <td>d3d12game_win32</td>
-     <td><a href="https://github.com/walbourn/directx-vs-templates/raw/master/d3d12game_win32/CMakeLists.txt">CMakeLists.txt</a></td>
-     <td><a href="https://github.com/walbourn/directx-vs-templates/raw/master/d3d12game_win32/CMakeSettings.json">CMakeSettings.json</a></td>
+     <td><a href="https://github.com/walbourn/directx-vs-templates/raw/main/d3d12game_win32/CMakeLists.txt">CMakeLists.txt</a></td>
+     <td><a href="https://github.com/walbourn/directx-vs-templates/raw/main/d3d12game_win32/CMakeSettings.json">CMakeSettings.json</a></td>
  </tr>
  <tr>
      <td>d3d12game_win32_dr</td>
-     <td><a href="https://github.com/walbourn/directx-vs-templates/raw/master/d3d12game_win32_dr/CMakeLists.txt">CMakeLists.txt</a></td>
-     <td><a href="https://github.com/walbourn/directx-vs-templates/raw/master/d3d12game_win32_dr/CMakeSettings.json">CMakeSettings.json</a></td>
+     <td><a href="https://github.com/walbourn/directx-vs-templates/raw/main/d3d12game_win32_dr/CMakeLists.txt">CMakeLists.txt</a></td>
+     <td><a href="https://github.com/walbourn/directx-vs-templates/raw/main/d3d12game_win32_dr/CMakeSettings.json">CMakeSettings.json</a></td>
  </tr>
 </table>
 
-To create a new template instance without the use of Visual Studio, you can use the [``createcmake.ps1``](https://github.com/walbourn/directx-vs-templates/blob/master/VSIX/createcmake.ps1) PowerShell script.
+To create a new template instance without the use of Visual Studio, you can use the [``createcmake.ps1``](https://github.com/walbourn/directx-vs-templates/blob/main/VSIX/createcmake.ps1) PowerShell script.
 
 > To use the latest versions of DirectXMath and the Direct3D 12 headers, install them via [vcpkg](https://vcpkg.io/) and then add ``cmakeToolchain`` set to ``D:\\vcpkg\\scripts\\buildsystems\\vcpkg.cmake``. The ``CMakeLists.txt`` will automatically use the vcpkg libraries.
