@@ -89,22 +89,22 @@ There are CMake files available for the Win32 templates here:
  <tr>
      <td>d3d11game_win32</td>
      <td><a href="https://github.com/walbourn/directx-vs-templates/raw/main/d3d11game_win32/CMakeLists.txt">CMakeLists.txt</a></td>
-     <td><a href="https://github.com/walbourn/directx-vs-templates/raw/main/d3d11game_win32/CMakeSettings.json">CMakeSettings.json</a></td>
+     <td><a href="https://github.com/walbourn/directx-vs-templates/raw/main/d3d11game_win32/CMakePresets.json">CMakePresets.json</a></td>
  </tr>
  <tr>
      <td>d3d11game_win32_dr</td>
      <td><a href="https://github.com/walbourn/directx-vs-templates/raw/main/d3d11game_win32_dr/CMakeLists.txt">CMakeLists.txt</a></td>
-     <td><a href="https://github.com/walbourn/directx-vs-templates/raw/main/d3d11game_win32_dr/CMakeSettings.json">CMakeSettings.json</a></td>
+     <td><a href="https://github.com/walbourn/directx-vs-templates/raw/main/d3d11game_win32_dr/CMakePresets.json">CMakePresets.json</a></td>
  </tr>
  <tr>
      <td>d3d12game_win32</td>
      <td><a href="https://github.com/walbourn/directx-vs-templates/raw/main/d3d12game_win32/CMakeLists.txt">CMakeLists.txt</a></td>
-     <td><a href="https://github.com/walbourn/directx-vs-templates/raw/main/d3d12game_win32/CMakeSettings.json">CMakeSettings.json</a></td>
+     <td><a href="https://github.com/walbourn/directx-vs-templates/raw/main/d3d12game_win32/CMakePresets.json">CMakePresets.json</a></td>
  </tr>
  <tr>
      <td>d3d12game_win32_dr</td>
      <td><a href="https://github.com/walbourn/directx-vs-templates/raw/main/d3d12game_win32_dr/CMakeLists.txt">CMakeLists.txt</a></td>
-     <td><a href="https://github.com/walbourn/directx-vs-templates/raw/main/d3d12game_win32_dr/CMakeSettings.json">CMakeSettings.json</a></td>
+     <td><a href="https://github.com/walbourn/directx-vs-templates/raw/main/d3d12game_win32_dr/CMakePresets.json">CMakePresets.json</a></td>
  </tr>
 </table>
 
