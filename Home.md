@@ -19,7 +19,7 @@ There are two versions of each template. The standard version is described in th
 
 ![New Project](https://github.com/walbourn/directx-vs-templates/wiki/newprojectui.PNG)
 
-## Visual Studio 2019
+## Visual Studio 2019 / 2022
 * From the drop-down menu, select **File** and then **New** -> **Project...** or on the startup dialog select **Create a new project**
 * Select "Games" on the project types filter. You can optionally type "Win32" or "UWP" in the search box as well.
 
@@ -36,7 +36,7 @@ VSIXInstaller.exe /q /u:Direct3DUWPGame-1
 
 ## d3d11game_win32, d3d12game_win32  
 
-Contains the Visual Studio 2017 and 2019 version of the Direct3D Win32 Game Visual Studio templates for Direct3D 11 and Direct3D 12.
+Contains the Visual Studio 2017, 2019, and 2022 version of the Direct3D Win32 Game Visual Studio templates for Direct3D 11 and Direct3D 12.
 
 Install this using ``VSIX\Direct3DUWPGame.vsix``
 
@@ -44,7 +44,7 @@ Install this using ``VSIX\Direct3DUWPGame.vsix``
 
 ## d3d11game_uwp, d3d12game_uwp
 
-Contains the Direct3D UWP Game Visual Studio template for VS 2017 and 2019 for the universal Windows platform for Windows 10 for Direct3D 11 and Direct3D 12.
+Contains the Direct3D UWP Game Visual Studio template for VS 2017, 2019, and 2022 for the universal Windows platform for Windows 10 for Direct3D 11 and Direct3D 12.
 
 Install this using ``VSIX\Direct3DUWPGame.vsix``
 
@@ -54,7 +54,7 @@ DeviceResources variants of the templates.
 
 ## d3d11game_uwp_cppwinrt, d3d12game_uwp_cppwinrt, d3d11game_uwp_cppwinrt_dr, d3d12game_uwp_cppwinrt_dr
 
-Contains a Direct3D UWP Game Visual Studio template for VS 2017 and 2019 that makes use of the [C++/WinRT](https://github.com/Microsoft/cppwinrt) language projections rather than C++/CX (``/ZW``).
+Contains a Direct3D UWP Game Visual Studio template for VS 2017, 2019, and 2022 that makes use of the [C++/WinRT](https://github.com/Microsoft/cppwinrt) language projections rather than C++/CX (``/ZW``).
 
 > These templates make use of ``Microsoft::WRL::ComPtr`` rather than ``winrt::com_ptr`` so the code is more consistent between the various version. When using C++/WinRT and WRL together, you may have to use explicit ``winrt::`` name resolution for the ``Windows`` and ``Windows::Foundation`` namespaces as WRL declares a few templates in those namespaces that you can't avoid when using WRL.
 
