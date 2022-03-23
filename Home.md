@@ -130,4 +130,16 @@ There are CMake files available for the Win32 and C++/WinRT UWP templates here:
 
 To create a new template instance without the use of Visual Studio, you can use the [``createcmake.ps1``](https://github.com/walbourn/directx-vs-templates/blob/main/VSIX/createcmake.ps1) PowerShell script. For the UWP templates, this also substitutes values into the ``Package.appxmanifest`` needed to use it as a config file in CMake.
 
+```ps1
+cd VSIX
+.\createcmake.ps1 d3d11game_win32 Direct3DGame $Env:USERPROFILE\source
+.\createcmake.ps1 d3d11game_win32_dr Direct3DGameDR $Env:USERPROFILE\source
+.\createcmake.ps1 d3d12game_win32 Direct3D12Game $Env:USERPROFILE\source
+.\createcmake.ps1 d3d12game_win32_dr Direct3D12GameDR $Env:USERPROFILE\source
+.\createcmake.ps1 d3d11game_uwp_cppwinrt Direct3DUWPGame $Env:USERPROFILE\source
+.\createcmake.ps1 d3d11game_uwp_cppwinrt_dr Direct3DUWPGameDR $Env:USERPROFILE\source
+.\createcmake.ps1 d3d12game_uwp_cppwinrt Direct3DUWP12Game $Env:USERPROFILE\source
+.\createcmake.ps1 d3d12game_uwp_cppwinrt_dr Direct3DUWP12GameDR $Env:USERPROFILE\source
+```
+
 > To use the latest versions of DirectXMath and the Direct3D 12 headers, install them via [vcpkg](https://vcpkg.io/) and then add ``cmakeToolchain`` set to ``D:\\vcpkg\\scripts\\buildsystems\\vcpkg.cmake``. The ``CMakeLists.txt`` will automatically use the vcpkg libraries. The **CMakePresets.json** for *-VCPKG* use the ``VCPKG_ROOT`` environment variable.
