@@ -143,3 +143,9 @@ cd directx-vs-templates\VSIX
 ```
 
 > To use the latest versions of DirectXMath and the Direct3D 12 headers, install them via [vcpkg](https://vcpkg.io/) and then add ``cmakeToolchain`` set to ``D:\\vcpkg\\scripts\\buildsystems\\vcpkg.cmake``. The ``CMakeLists.txt`` will automatically use the vcpkg libraries. The **CMakePresets.json** for *-VCPKG* use the ``VCPKG_ROOT`` environment variable.
+
+# Tool Kit Integration
+
+In the DirectX 11 and 12 versions of the templates with CMake support, there is commented out references to the VCPKG version of the tool kit.
+
+In the DirectX 12 versions of the templates, there are commented out place in **Game.cpp** in ``Present``, device resource creation, and device-lost handling. Using these also requires adding `#include <GraphicsMemory.h>`` to the **pch.h**.
