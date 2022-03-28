@@ -148,4 +148,4 @@ cd directx-vs-templates\VSIX
 
 In the DirectX 11 and 12 versions of the templates with CMake support, there is commented out references to the VCPKG version of the tool kit.
 
-In the DirectX 12 versions of the templates, there are commented out place in **Game.cpp** in ``Present``, device resource creation, and device-lost handling. Using these also requires adding `#include <GraphicsMemory.h>`` to the **pch.h**.
+In the DirectX 12 versions of the templates, there are commented out place in **Game.cpp** in ``Present``, device resource creation, and device-lost handling. Using these also requires uncommenting the ``#include <GraphicsMemory.h>`` in the **pch.h**.
