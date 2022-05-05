@@ -10,6 +10,8 @@
 * Visual Studio 2022
 * Visual Studio 2019
 * Visual Studio 2017
+* clang v11 or later
+* GNUC/MinGW 11 or later
 
 # Related Projects
 
