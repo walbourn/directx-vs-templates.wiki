@@ -2,9 +2,9 @@
 
 ![GitHub last commit](https://img.shields.io/github/last-commit/walbourn/directx-vs-templates?style=for-the-badge)
 
-Install the latest with this link for [VS 2017 / VS 2019 / VS 2022](https://github.com/walbourn/directx-vs-templates/raw/main/VSIX/Direct3DUWPGame.vsix). If you already have an older version installed, you can uninstall it from Visual Studio via Tools -> Extensions and Updates...
+Install the latest with this link for [VS 2019 / VS 2022](https://github.com/walbourn/directx-vs-templates/raw/main/VSIX/Direct3DUWPGame.vsix). If you already have an older version installed, you can uninstall it from Visual Studio via Tools -> Extensions and Updates...
 
-> The last VS 2013 version of the ``VSIX`` was [July 2017](https://github.com/walbourn/directx-vs-templates/raw/jul2017/VSIX/Direct3DWin32Game.vsix). The last VS 2015 version was [October 2019](https://github.com/walbourn/directx-vs-templates/raw/oct2019/VSIX/Direct3DUWPGame.vsix).
+> The last VS 2013 version of the ``VSIX`` was [July 2017](https://github.com/walbourn/directx-vs-templates/raw/jul2017/VSIX/Direct3DWin32Game.vsix). The last VS 2015 version was [October 2019](https://github.com/walbourn/directx-vs-templates/raw/oct2019/VSIX/Direct3DUWPGame.vsix). The last VS 2017 version was [March 2022](https://github.com/walbourn/directx-vs-templates/raw/mar2022/VSIX/Direct3DUWPGame.vsix).
 
 # Direct3D Game VS project templates
 This repo contains Visual C++ project templates for game programming with DirectX. They are primarily intended for developer education, samples, and tutorials.
@@ -12,12 +12,6 @@ This repo contains Visual C++ project templates for game programming with Direct
 There are two versions of each template. The standard version is described in the _Basic game loop_ tutorial lesson ([DX11](https://github.com/Microsoft/DirectXTK/wiki/The-basic-game-loop) or [DX12](https://github.com/Microsoft/DirectXTK12/wiki/The-basic-game-loop)). The DR version adds a ``DeviceResources`` ([DX11](https://github.com/Microsoft/DirectXTK/wiki/DeviceResources) or [DX12](https://github.com/Microsoft/DirectXTK12/wiki/DeviceResources)) abstraction to isolate the device and swapchain code into it's own helper class.
 
 > See [this blog post](https://walbourn.github.io/direct3d-win32-game-visual-studio-template/) and [this one](https://walbourn.github.io/direct3d-game-visual-studio-templates-redux/).
-
-## Visual Studio 2017
-* From the drop-down menu, select **File** and then **New** -> **Project...**
-* Select "Visual C++" on the left-hand tree-view.
-
-![New Project](https://github.com/walbourn/directx-vs-templates/wiki/newprojectui.PNG)
 
 ## Visual Studio 2019 / 2022
 * From the drop-down menu, select **File** and then **New** -> **Project...** or on the startup dialog select **Create a new project**
@@ -36,7 +30,7 @@ VSIXInstaller.exe /q /u:Direct3DUWPGame-1
 
 ## d3d11game_win32, d3d12game_win32  
 
-Contains the Visual Studio 2017, 2019, and 2022 version of the Direct3D Win32 Game Visual Studio templates for Direct3D 11 and Direct3D 12.
+Contains the Visual Studio 2019 and 2022 version of the Direct3D Win32 Game Visual Studio templates for Direct3D 11 and Direct3D 12.
 
 Install this using ``VSIX\Direct3DUWPGame.vsix``
 
@@ -44,7 +38,7 @@ Install this using ``VSIX\Direct3DUWPGame.vsix``
 
 ## d3d11game_uwp, d3d12game_uwp
 
-Contains the Direct3D UWP Game Visual Studio template for VS 2017, 2019, and 2022 for the universal Windows platform for Windows 10 for Direct3D 11 and Direct3D 12.
+Contains the Direct3D UWP Game Visual Studio template for VS 2019 and 2022 for the universal Windows platform for Windows 10 for Direct3D 11 and Direct3D 12.
 
 Install this using ``VSIX\Direct3DUWPGame.vsix``
 
@@ -54,7 +48,7 @@ DeviceResources variants of the templates.
 
 ## d3d11game_uwp_cppwinrt, d3d12game_uwp_cppwinrt, d3d11game_uwp_cppwinrt_dr, d3d12game_uwp_cppwinrt_dr
 
-Contains a Direct3D UWP Game Visual Studio template for VS 2017, 2019, and 2022 that makes use of the [C++/WinRT](https://github.com/Microsoft/cppwinrt) language projections rather than C++/CX (``/ZW``).
+Contains a Direct3D UWP Game Visual Studio template for VS 2019 and 2022 that makes use of the [C++/WinRT](https://github.com/Microsoft/cppwinrt) language projections rather than C++/CX (``/ZW``).
 
 > These templates make use of ``Microsoft::WRL::ComPtr`` rather than ``winrt::com_ptr`` so the code is more consistent between the various version. When using C++/WinRT and WRL together, you may have to use explicit ``winrt::`` name resolution for the ``Windows`` and ``Windows::Foundation`` namespaces as WRL declares a few templates in those namespaces that you can't avoid when using WRL.
 
@@ -64,22 +58,14 @@ VS Express editions do not support the extensibility features needed to install 
 > The source for the ``Direct3DUWPGame.vsix`` is on GitHub. This requires VS 2017 with the *.NET desktop development* workload (``Microsoft.VisualStudio.Workload.ManagedDesktop``) and the *Visual Studio extension development* workload (``Microsoft.VisualStudio.Workload.VisualStudioExtension``).
 
 # Windows 10 SDK Usage
-With [VS 2017](https://blogs.msdn.microsoft.com/chuckw/2017/03/07/visual-studio-2017/), when you create a project you will be prompted with a dialog to select which version of the Windows 10 SDK to use which will set the ``<WindowsTargetPlatformVersion>`` and ``<WindowsTargetPlatformMinVersion>`` values.
+When you create a UWP project you will be prompted with a dialog to select which version of the Windows 10 SDK to use which will set the ``<WindowsTargetPlatformVersion>`` and ``<WindowsTargetPlatformMinVersion>`` values.
 
 ![New Universal Windows Project](https://github.com/walbourn/directx-vs-templates/wiki/newuwpui.PNG)
 
-> The Win32 VS templates use the same wizard, so will trigger the same dialog with the same title "New Universal Windows Project". DirectX 12 APIs are only in the Windows 10 SDK and the dialog lets you select the *Target Version* to build against. With VS 2017, the Windows 8.1 SDK is not installed by default, so these templates encourage using the Windows 10 SDK for all project types. Note that the *Minimum Version* value is not used by Win32 projects.
-
 # Release notes
-* The latest version of ``d3dx12.h`` requires the *Windows 10 SDK Anniversary Update SDK* [14393](https://walbourn.github.io/windows-10-anniversary-update-sdk/) or later.
+* The latest version of ``d3dx12.h`` requires the *Windows 10 SDK* [19041](https://walbourn.github.io/windows-10-may-2020-update-sdk/) or later.
 
-* When using C++/WinRT with the Windows 10 Fall Creators Update SDK (16299), use NuGet package [2017.10.13](https://www.nuget.org/packages/cppwinrt/2017.10.13.1)
-
-* When using C++/WinRT with the Windows 10 April 2018 Update SDK (17134) or later, use of the NuGet package is not required. See [this blog post](https://devblogs.microsoft.com/cppblog/cppwinrt-is-now-included-the-windows-sdk/).
-
-* VS 2019 users wanting to make use of C++/WinRT should upgrade to the Windows 10 SDK ([19041](https://walbourn.github.io/windows-10-may-2020-update-sdk/)) or utilize the [Microsoft.Windows.CppWinRT](https://www.nuget.org/packages/Microsoft.Windows.CppWinRT/) NuGet package.
-
-* VS 2017 users should apply the [15.5 update](https://walbourn.github.io/vs-2017-15-5-update/) or later.
+* VS 2019 users should apply the [16.9 update](https://walbourn.github.io/vs-2019-update-9/) or later.
 
 # CMake projects
 
