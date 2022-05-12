@@ -55,7 +55,7 @@ Contains a Direct3D UWP Game Visual Studio template for VS 2019 and 2022 that ma
 # VSIX
 VS Express editions do not support the extensibility features needed to install a ``VSIX`` package. Use VS Community or Pro+ editions instead.
 
-> The source for the ``Direct3DUWPGame.vsix`` is on GitHub. This requires VS 2017 with the *.NET desktop development* workload (``Microsoft.VisualStudio.Workload.ManagedDesktop``) and the *Visual Studio extension development* workload (``Microsoft.VisualStudio.Workload.VisualStudioExtension``).
+> The source for the ``Direct3DUWPGame.vsix`` is on GitHub. This requires VS 2019 with the *.NET desktop development* workload (``Microsoft.VisualStudio.Workload.ManagedDesktop``) and the *Visual Studio extension development* workload (``Microsoft.VisualStudio.Workload.VisualStudioExtension``).
 
 # Windows 10 SDK Usage
 When you create a UWP project you will be prompted with a dialog to select which version of the Windows 10 SDK to use which will set the ``<WindowsTargetPlatformVersion>`` and ``<WindowsTargetPlatformMinVersion>`` values.
