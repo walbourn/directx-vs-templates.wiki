@@ -4,12 +4,11 @@
 * Windows 11
 * Windows 10
 * Windows 8.1
-* Windows 7 Service Pack 1
 
 # For Development
 * Visual Studio 2022
-* Visual Studio 2019
-* clang/LLVM v12 - v16
+* Visual Studio 2019 (16.11)
+* clang/LLVM v12 - v19
 * MinGW 12.2, 13.2
 * CMake 3.20
 
