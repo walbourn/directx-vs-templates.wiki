@@ -32,7 +32,7 @@ VSIXInstaller.exe /q /u:Direct3DUWPGame-1
 
 Contains the Visual Studio 2022 version of the Direct3D Win32 Game Visual Studio template for Direct3D 12 which makes use of the [vcpkg Package Manager](https://vcpkg.io/) to get the latest DirectXMath, DirectX Shader Compiler, DirectX 12 Agility SDK, and WinPixEventRuntime.
 
-> This version requires `Microsoft.Component.vcpkg` is installed. The project will emit an error message if it is not found. Note also that due to 'path depth' issues, you should create this project in as 'shallow' a directory as possible or it might fail to build. Note that the 'baseline' hash in the `vcpkg-configuration.json` is based on the 'head' commit of the VCPKG GitHub repository at the time of template instantiation.
+> This version requires the `Microsoft.VisualStudio.Component.Vcpkg` is installed. The project will emit an error message if it is not found. Note also that due to 'path depth' issues, you should create this project in as 'shallow' a directory as possible or it might fail to build. Note that the 'baseline' hash in the `vcpkg-configuration.json` is based on the 'head' commit of the VCPKG GitHub repository at the time of template instantiation.
 
 ## d3d11game_win32, d3d12game_win32  
 
