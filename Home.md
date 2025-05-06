@@ -139,6 +139,7 @@ Change to ``VSIX``:
 .\createcmake.ps1 d3d11game_uwp_cppwinrt_dr Direct3DUWPGameDR $Env:USERPROFILE\source
 .\createcmake.ps1 d3d12game_uwp_cppwinrt Direct3DUWP12Game $Env:USERPROFILE\source
 .\createcmake.ps1 d3d12game_uwp_cppwinrt_dr Direct3DUWP12GameDR $Env:USERPROFILE\source
+.\createcmake.ps1 d3d12game_vcpkg Direct3D12GameVCPKG $Env:USERPROFILE\source
 ```
 
 > To use the latest versions of DirectXMath and the Direct3D 12 headers, install them via [vcpkg](https://vcpkg.io/) and then add ``cmakeToolchain`` set to ``D:\\vcpkg\\scripts\\buildsystems\\vcpkg.cmake``. The ``CMakeLists.txt`` will automatically use the vcpkg libraries. The **CMakePresets.json** for *-VCPKG* use the ``VCPKG_ROOT`` environment variable.
