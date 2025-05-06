@@ -28,6 +28,13 @@ You can also remove all instances from a Visual Studio Developer Command Prompt:
 VSIXInstaller.exe /q /u:Direct3DUWPGame-1
 ```
 
+## d3d12game_vcpkg
+
+Contains the Visual Studio 2022 version of the Direct3D Win32 Game Visual Studio template for Direct3D 12 which makes use of the [vcpkg Package Manager](https://vcpkg.io/) to get the latest *directxmath*, *directx-dxc*, *directx12-agility*, and *winpixevent* headers.
+
+> This version requires `Microsoft.Component.vcpkg` is installed. The project will emit a warning if it is not found. Note also that due to 'path depth' issues, you should create this project in as 'shallow' a directory as possible or it might fail to build.
+
+
 ## d3d11game_win32, d3d12game_win32  
 
 Contains the Visual Studio 2019 and 2022 version of the Direct3D Win32 Game Visual Studio templates for Direct3D 11 and Direct3D 12.
