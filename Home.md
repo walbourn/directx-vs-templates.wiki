@@ -82,46 +82,55 @@ There are CMake files available for the Win32 and C++/WinRT UWP templates here:
      <td>d3d11game_win32</td>
      <td><a href="https://github.com/walbourn/directx-vs-templates/raw/main/d3d11game_win32/CMakeLists.txt">CMakeLists.txt</a></td>
      <td><a href="https://github.com/walbourn/directx-vs-templates/raw/main/d3d11game_win32/CMakePresets.json">CMakePresets.json</a></td>
+     <td><a href="https://github.com/walbourn/directx-vs-templates/blob/main/build/CompilerAndLinker.cmake">CompilerAndLinker.cmake</a></td>
  </tr>
  <tr>
      <td>d3d11game_win32_dr</td>
      <td><a href="https://github.com/walbourn/directx-vs-templates/raw/main/d3d11game_win32_dr/CMakeLists.txt">CMakeLists.txt</a></td>
      <td><a href="https://github.com/walbourn/directx-vs-templates/raw/main/d3d11game_win32_dr/CMakePresets.json">CMakePresets.json</a></td>
+     <td><a href="https://github.com/walbourn/directx-vs-templates/blob/main/build/CompilerAndLinker.cmake">CompilerAndLinker.cmake</a></td>
  </tr>
  <tr>
      <td>d3d11game_uwp_cppwinrt</td>
      <td><a href="https://github.com/walbourn/directx-vs-templates/raw/main/d3d11game_uwp_cppwinrt/CMakeLists.txt">CMakeLists.txt</a></td>
      <td><a href="https://github.com/walbourn/directx-vs-templates/raw/main/d3d11game_uwp_cppwinrt/CMakePresets.json">CMakePresets.json</a></td>
+     <td><a href="https://github.com/walbourn/directx-vs-templates/blob/main/build/CompilerAndLinker.cmake">CompilerAndLinker.cmake</a></td>
  </tr>
  <tr>
      <td>d3d11game_uwp_cppwinrt_dr</td>
      <td><a href="https://github.com/walbourn/directx-vs-templates/raw/main/d3d11game_uwp_cppwinrt_dr/CMakeLists.txt">CMakeLists.txt</a></td>
      <td><a href="https://github.com/walbourn/directx-vs-templates/raw/main/d3d11game_uwp_cppwinrt_dr/CMakePresets.json">CMakePresets.json</a></td>
+     <td><a href="https://github.com/walbourn/directx-vs-templates/blob/main/build/CompilerAndLinker.cmake">CompilerAndLinker.cmake</a></td>
  </tr>
  <tr>
      <td>d3d12game_win32</td>
      <td><a href="https://github.com/walbourn/directx-vs-templates/raw/main/d3d12game_win32/CMakeLists.txt">CMakeLists.txt</a></td>
      <td><a href="https://github.com/walbourn/directx-vs-templates/raw/main/d3d12game_win32/CMakePresets.json">CMakePresets.json</a></td>
+     <td><a href="https://github.com/walbourn/directx-vs-templates/blob/main/build/CompilerAndLinker.cmake">CompilerAndLinker.cmake</a></td>
  </tr>
  <tr>
      <td>d3d12game_win32_dr</td>
      <td><a href="https://github.com/walbourn/directx-vs-templates/raw/main/d3d12game_win32_dr/CMakeLists.txt">CMakeLists.txt</a></td>
      <td><a href="https://github.com/walbourn/directx-vs-templates/raw/main/d3d12game_win32_dr/CMakePresets.json">CMakePresets.json</a></td>
+     <td><a href="https://github.com/walbourn/directx-vs-templates/blob/main/build/CompilerAndLinker.cmake">CompilerAndLinker.cmake</a></td>
  </tr>
  <tr>
      <td>d3d12game_uwp_cppwinrt</td>
      <td><a href="https://github.com/walbourn/directx-vs-templates/raw/main/d3d12game_uwp_cppwinrt/CMakeLists.txt">CMakeLists.txt</a></td>
      <td><a href="https://github.com/walbourn/directx-vs-templates/raw/main/d3d12game_uwp_cppwinrt/CMakePresets.json">CMakePresets.json</a></td>
+     <td><a href="https://github.com/walbourn/directx-vs-templates/blob/main/build/CompilerAndLinker.cmake">CompilerAndLinker.cmake</a></td>
  </tr>
  <tr>
      <td>d3d12game_uwp_cppwinrt_dr</td>
      <td><a href="https://github.com/walbourn/directx-vs-templates/raw/main/d3d12game_uwp_cppwinrt_dr/CMakeLists.txt">CMakeLists.txt</a></td>
      <td><a href="https://github.com/walbourn/directx-vs-templates/raw/main/d3d12game_uwp_cppwinrt_dr/CMakePresets.json">CMakePresets.json</a></td>
+     <td><a href="https://github.com/walbourn/directx-vs-templates/blob/main/build/CompilerAndLinker.cmake">CompilerAndLinker.cmake</a></td>
  </tr>
  <tr>
      <td>d3d12game_vcpkg</td>
      <td><a href="https://github.com/walbourn/directx-vs-templates/raw/main/d3d12game_vcpkg/CMakeLists.txt">CMakeLists.txt</a></td>
      <td><a href="https://github.com/walbourn/directx-vs-templates/raw/main/d3d12game_vcpkg/CMakePresets.json">CMakePresets.json</a></td>
+     <td><a href="https://github.com/walbourn/directx-vs-templates/blob/main/build/CompilerAndLinker.cmake">CompilerAndLinker.cmake</a></td>
  </tr>
 </table>
 
