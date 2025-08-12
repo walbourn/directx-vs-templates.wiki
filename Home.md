@@ -63,6 +63,24 @@ VS Express editions do not support the extensibility features needed to install 
 
 > The source for the ``Direct3DUWPGame.vsix`` is on GitHub. This requires VS 2019 with the *.NET desktop development* workload (``Microsoft.VisualStudio.Workload.ManagedDesktop``) and the *Visual Studio extension development* workload (``Microsoft.VisualStudio.Workload.VisualStudioExtension``).
 
+To create a new template instance without the use of Visual Studio, you can use the `createmsbuild.ps1` PowerShell script. For the UWP templates, this also substitutes values into the ``Package.appxmanifest`` needed to use it as a config file in CMake.
+
+Change to the ``VSIX`` subdirectory :
+
+```ps1
+.\createmsbuild.ps1 d3d11game_win32 Direct3DGame $Env:USERPROFILE\source
+.\createmsbuild.ps1 d3d11game_win32_dr Direct3DGameDR $Env:USERPROFILE\source
+.\createmsbuild.ps1 d3d12game_win32 Direct3D12Game $Env:USERPROFILE\source
+.\createmsbuild.ps1 d3d12game_win32_dr Direct3D12GameDR $Env:USERPROFILE\source
+.\createmsbuild.ps1 d3d11game_uwp_cppwinrt Direct3DUWPGame $Env:USERPROFILE\source
+.\createmsbuild.ps1 d3d11game_uwp_cppwinrt_dr Direct3DUWPGameDR $Env:USERPROFILE\source
+.\createmsbuild.ps1 d3d12game_uwp_cppwinrt Direct3DUWP12Game $Env:USERPROFILE\source
+.\createmsbuild.ps1 d3d12game_uwp_cppwinrt_dr Direct3WP12GameDR $Env:USERPROFILE\source
+.\createmsbuild.ps1 d3d11game_vcpkg Direct3DGameVCPKG $Env:USERPROFILE\source
+.\createmsbuild.ps1 d3d12game_vcpkg Direct3D12GameVCPKG $Env:USERPROFILE\source
+```
+
+
 # Windows 10 SDK Usage
 When you create a UWP project you will be prompted with a dialog to select which version of the Windows 10 SDK to use which will set the ``<WindowsTargetPlatformVersion>`` and ``<WindowsTargetPlatformMinVersion>`` values.
 
@@ -140,10 +158,9 @@ There are CMake files available for the Win32 and C++/WinRT UWP templates here:
  </tr>
 </table>
 
-To create a new template instance without the use of Visual Studio, you can use the [``createcmake.ps1``](https://github.com/walbourn/directx-vs-templates/blob/main/VSIX/createcmake.ps1) PowerShell script. For the UWP templates, this also substitutes values into the ``Package.appxmanifest`` needed to use it as a config file in CMake.
+To create a new template instance without the use of Visual Studio, you can use the `createcmake.ps1` PowerShell script. For the UWP templates, this also substitutes values into the ``Package.appxmanifest`` needed to use it as a config file in CMake.
 
-
-Change to ``VSIX``:
+Change to the ``VSIX`` subdirectory :
 
 ```ps1
 .\createcmake.ps1 d3d11game_win32 Direct3DGame $Env:USERPROFILE\source
@@ -154,6 +171,7 @@ Change to ``VSIX``:
 .\createcmake.ps1 d3d11game_uwp_cppwinrt_dr Direct3DUWPGameDR $Env:USERPROFILE\source
 .\createcmake.ps1 d3d12game_uwp_cppwinrt Direct3DUWP12Game $Env:USERPROFILE\source
 .\createcmake.ps1 d3d12game_uwp_cppwinrt_dr Direct3DUWP12GameDR $Env:USERPROFILE\source
+.\createcmake.ps1 d3d11game_vcpkg Direct3DGameVCPKG $Env:USERPROFILE\source
 .\createcmake.ps1 d3d12game_vcpkg Direct3D12GameVCPKG $Env:USERPROFILE\source
 ```
 
