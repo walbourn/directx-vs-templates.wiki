@@ -87,6 +87,9 @@ When you create a UWP project you will be prompted with a dialog to select which
 ![New Universal Windows Project](https://github.com/walbourn/directx-vs-templates/wiki/newuwpui.PNG)
 
 # Release notes
+
+* The CMake projects require 3.21 or later. VS 2019 users will need to install a standalone version of CMake 3.21 or later and add it to their PATH.
+
 * The latest version of ``d3dx12.h`` requires the *Windows 10 SDK* [19041](https://walbourn.github.io/windows-10-may-2020-update-sdk/) or later.
 
 * VS 2019 users should apply the [16.11](https://walbourn.github.io/vs-2019-update-11/) update.
