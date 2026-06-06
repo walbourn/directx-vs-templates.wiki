@@ -6,8 +6,8 @@
 * Windows 8.1
 
 # For Development
+* Visual Studio 2026
 * Visual Studio 2022
-* Visual Studio 2019 (16.11)
 * clang/LLVM v12 - v20
 * MinGW 12.2, 13.2
 * CMake 3.21
