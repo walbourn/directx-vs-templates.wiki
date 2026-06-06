@@ -61,7 +61,7 @@ Contains a Direct3D UWP Game Visual Studio template that makes use of the [C++/W
 # VSIX
 VS Express editions do not support the extensibility features needed to install a ``VSIX`` package. Use VS Community or Pro+ editions instead.
 
-> The source for the ``Direct3DUWPGame.vsix`` is on GitHub. This requires VS 2019 with the *.NET desktop development* workload (``Microsoft.VisualStudio.Workload.ManagedDesktop``) and the *Visual Studio extension development* workload (``Microsoft.VisualStudio.Workload.VisualStudioExtension``).
+> The source for the ``Direct3DUWPGame.vsix`` is on GitHub. This requires VS 2022 with the *.NET desktop development* workload (``Microsoft.VisualStudio.Workload.ManagedDesktop``) and the *Visual Studio extension development* workload (``Microsoft.VisualStudio.Workload.VisualStudioExtension``).
 
 To create a new template instance without the use of Visual Studio, you can use the `createmsbuild.ps1` PowerShell script.
 
